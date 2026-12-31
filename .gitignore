@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+.claude/
+.keep-control/
+.codex-like-code-peek/

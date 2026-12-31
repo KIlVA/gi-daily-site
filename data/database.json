@@ -1,0 +1,632 @@
+{
+  "2026-04-15": {
+    "date": "2026-04-15",
+    "vol": 20260415,
+    "weekday": "WEDNESDAY",
+    "ticker": [
+      "Newzoo报告：PC市场非Top 20游戏收入占比首超50%，长尾效应加速显现",
+      "Xbox CEO内部承认Game Pass定价过高，弹性订阅体系重构在即",
+      "Amazon Luna宣布6月关闭第三方游戏商店，云平台加速'围墙花园'化"
+    ],
+    "hero": {
+      "title": "PC市场权力再分配：Newzoo数据显示头部垄断正在松动",
+      "summary": "Newzoo最新年度《PC与主机游戏报告》揭示出一个结构性转变：PC平台Top 20以外游戏的收入贡献首次突破50%，标志着平台收入格局从'赢家通吃'向'长尾崛起'演进。PlayStation平台腰部游戏收入占比已从2022年的33%升至38%，同期玩家时长增幅高达32%；Xbox平台非头部游戏时长增长12%。Rust、DayZ、Dead by Daylight等常青游戏持续蓄力是核心驱动力。数据传递的战略信号清晰：在顶流IP之外布局腰部内容的商业价值正在量化兑现，留存深耕与社区运营已成为与流量获取同等重要的竞争变量。",
+      "tags": [
+        "Newzoo",
+        "PC市场",
+        "长尾经济",
+        "游戏数据"
+      ]
+    },
+    "news": [
+      {
+        "type": "AI与创作",
+        "title": "Infold Games CTO：AI能提速生产，但'没有灵魂'无法替代核心创作者",
+        "body": "《无限暖暖》与《深空之眼》开发商Infold Games CTO季章在本届GDC旧金山场上明确表态：AI工具可提升部分开发效率，但'无法为内容创作注入灵魂'，不能替代核心创作者岗位。他同时对显存价格上涨表示乐观，认为属于周期性成本压力。Infold两款全球头部二游基于完全不同的底层技术栈构建，高强度内容迭代能力是其持续竞争力的核心来源。",
+        "source": "GamesIndustry.biz / IGN Japan",
+        "business_impact": "中国头部二次元厂商对AI创作替代的公开立场，具有行业风向标意义",
+        "url": "https://www.gamesindustry.biz/infinity-nikki-and-love-and-deepspace-dev-ai-lacks-the-soul-to-replace-human-creators",
+        "image": "assets/img/cover-01.webp"
+      },
+      {
+        "type": "订阅经济",
+        "title": "Game Pass自我否定：微软CEO内部承认定价已'让玩家望而却步'",
+        "body": "微软游戏CEO Asha Sharma在一份内部备忘录（经The Verge披露）中罕见承认Game Pass已'对玩家来说过于昂贵'，并明确表示将向'更灵活的订阅体系'演进。此前微软于2025年将Game Pass价格上调高达50%，引发玩家强烈反弹。此番内部自我否定信号意味深长：订阅服务以量换价的逻辑面临根本性挑战，Xbox或将推出分层定价或更低门槛入口以重构用户获取漏斗。值得关注的是，微软同时表示部分区域自动续订用户不受已有涨价影响。",
+        "source": "GamesIndustry.biz / The Verge",
+        "business_impact": "Xbox订阅策略重大转向，或引发行业订阅定价连锁反应",
+        "url": "https://www.gamesindustry.biz/xbox-boss-reportedly-says-game-pass-has-become-too-expensive-for-players",
+        "image": "assets/img/cover-02.webp"
+      },
+      {
+        "type": "云游戏",
+        "title": "Amazon Luna全面关闭第三方生态：云平台走向'围墙花园'不可逆",
+        "body": "Amazon宣布将于2026年6月10日起，在Luna平台停止支持EA Store、Ubisoft Store、GOG及Ubisoft+等第三方商店与外部订阅，'自带游戏库'功能同步下线，届时仅有Luna标准或高级订阅用户可继续访问内容，平台不提供退款。此举标志着Amazon Luna运营六年后彻底放弃开放聚合模式，转向以自有订阅为核心的封闭生态——折射出云游戏平台在盈利压力下的普遍选择。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "第三方游戏发行商在云渠道的议价空间被进一步压缩",
+        "url": "https://www.gamesindustry.biz/amazon-luna-to-phase-out-support-for-third-party-subscriptions-and-game-stores",
+        "image": "assets/img/cover-03.webp"
+      }
+    ],
+    "marketing": [
+      {
+        "type": "变现策略",
+        "title": "Roblox Plus正式亮相：$5/月订阅构建创作者友好型变现飞轮",
+        "body": "Roblox宣布将于4月30日推出月订阅服务Roblox Plus，定价$5/月，订阅者可享受游戏内物品及Avatar 10%-20%折扣、免费访问付费私人服务器等权益。关键设计是Roblox自行补贴折扣差价，确保创作者每笔交易收入不变；订阅者可将同等Robux分散购买更多物品，从而驱动创作者整体收益增长。平台补贴转化消费频次提升，是Roblox在UGC生态中精心设计的正向循环。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "Roblox UGC创作者生态营收结构将因订阅驱动发生系统性改变",
+        "url": "https://www.gamesindustry.biz/roblox-unveils-new-subscription-service-roblox-plus",
+        "image": "assets/img/cover-04.webp"
+      }
+    ],
+    "events": [
+      {
+        "type": "政策扶持",
+        "title": "英国£3000万游戏增长包落地：三档资助覆盖初创到规模化全链路工作室",
+        "body": "英国政府正式启动£3000万游戏增长包：其中£2850万通过UK Games Fund分三档拨付——Entry Track（最高£2万，针对新成立工作室）、Emergent Track（最高£10万，原型开发）、Expansion Track（最高£25万，项目完成与工作室扩张）；另£150万授予伦敦游戏节未来三年运营。泰城地区（Dundee、Fife等）额外获得£2000万支持本地游戏与VR人才培育。这是英国以定向财政工具稳固其全球游戏制作中心地位的战略投资。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "欧洲独立游戏开发生态将因政府定向补贴获得结构性支撑",
+        "url": "https://www.gamesindustry.biz/uk-government-begins-rollout-of-30m-games-growth-package",
+        "image": "assets/img/cover-05.webp"
+      },
+      {
+        "type": "行业峰会",
+        "title": "ESA iicon峰会阵容扩容：EA、育碧、Take-Two、Riot四大CEO悉数登场",
+        "body": "美国娱乐软件协会（ESA）新会议品牌iicon公布最新嘉宾阵容：EA Sports CEO Andrew Wilson、Take-Two CEO Strauss Zelnick、育碧CEO Yves Guillemot、Riot CEO Dylan Jadeja及Savvy Games Group CEO Brian Ward等多位顶级高管确认出席。峰会将于4月27-29日在拉斯维加斯枫丹白露举行，聚焦'互动娱乐驱动的跨界增长机遇'。这是近年来行业规格最高的CEO级会议之一，或将释放重大跨界合作与IP授权信号。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "顶级CEO密集出席预示行业层面的战略协作与议题设定将于月底集中释放",
+        "url": "https://www.gamesindustry.biz/esas-iicon-conference-expands-speaker-lineup-with-eas-andrew-wilson-joining-ceos-of-ubisoft-take-two-riot-savvy-games-and-more",
+        "image": "assets/img/cover-06.webp"
+      },
+      {
+        "type": "平台治理",
+        "title": "Roblox推出年龄分级账户，6月上线强化未成年内容管控体系",
+        "body": "Roblox宣布6月推出两类未成年分级账户：面向5-8岁的'Roblox Kids'与面向9-15岁的'Roblox Select'，将年龄核验、内容评级、家长控制与实时多模态内容审核整合为统一框架，并对16岁以下用户可访问游戏实施动态筛选，包括开发者认证与扩展内容评估。此举是Roblox在全球青少年内容监管压力升温背景下的主动应对，也是其巩固家庭市场合规护城河的关键动作。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "青少年内容分级将成为UGC平台进入家庭市场的标准准入门槛",
+        "url": "https://www.gamesindustry.biz/roblox-launches-new-age-based-accounts-and-expanded-parental-controls-to-build-age-appropriate-experiences-for-all",
+        "image": "assets/img/cover-07.webp"
+      }
+    ]
+  },
+  "2026-04-22": {
+    "date": "2026-04-22",
+    "vol": 20260422,
+    "weekday": "WEDNESDAY",
+    "ticker": [
+      "Xbox Game Pass Ultimate降至$22.99，CoD新作从首日下架改为延迟一年入库",
+      "光荣特库摩上调FY26财报预期：普通利润暴增50%，《宝可梦：Pokopia》与《仁王3》居功至伟",
+      "Ubisoft取消Animal Crossing风格新作Alterra，这是今年第四款被砍的Ubisoft游戏",
+      "Sanrio正式成立Sanrio Games自研发行品牌，三年10款游戏投资约百亿日元"
+    ],
+    "hero": {
+      "title": "Game Pass降价+CoD首日撤场：微软订阅服务战略的最大一次自我纠偏",
+      "summary": "微软Xbox宣布Game Pass Ultimate月费从$29.99降至$22.99，PC Game Pass从$16.49降至$13.99，并宣告未来《使命召唤》新作将在发售约一年后才加入Game Pass——这是继2025年10月涨价50%之后最直接的战略逆转。Xbox Gaming CEO Asha Sharma坦言服务已对玩家过于昂贵，Circana分析师Piscatella直言Call of Duty「从未推动过大规模订阅增长，这一变化早该发生」；Ampere Analysis估算CoD进入Game Pass曾令微软损失逾3亿美元的潜在销售收入。分析师预期降价将推动订阅数反弹，但短期每用户平均收入仍会承压。与此同时，Ubisoft砍掉第四款游戏（代号Alterra），Sanrio/东映双双宣布自建游戏发行品牌——同一天里「大平台收缩」与「新IP进场」同步上演，折射出行业格局的深层裂变。",
+      "tags": [
+        "Xbox Game Pass",
+        "Call of Duty",
+        "Ubisoft",
+        "Sanrio Games",
+        "订阅模型"
+      ]
+    },
+    "news": [
+      {
+        "type": "平台策略",
+        "title": "微软Game Pass降价并将CoD延迟入库：$75亿收购的「最贵实验」宣告终结",
+        "body": "微软Xbox宣布即日起Game Pass Ultimate降至$22.99/月，PC Game Pass降至$13.99/月，未来《使命召唤》新作将不再首日进入Game Pass，改为发售约一年后的假日季加入。此前2025年10月，微软曾将Game Pass Ultimate从$19.99上涨至$29.99（+50%）。CoD于2024年进入Game Pass当年曾创订阅纪录，但2025年《黑色行动7》口碑平平，分析师估算一手销售损失逾3亿美元。Circana的Piscatella表示：「CoD从未推动大规模Xbox主机销售或订阅增长，这一变化早该发生。」微软同时表示现有CoD库存保持可用，Game Pass核心首发策略并未全面撤退。",
+        "source": "GamesIndustry.biz / Gematsu",
+        "business_impact": "CoD首发失守标志着「Game Pass即增长飞轮」假设正式失效；降价策略可重启订阅数增长，但短期ARPU将持续承压",
+        "url": "https://www.gamesindustry.biz/microsoft-cuts-game-pass-pricing-and-removes-call-of-duty-as-day-one-launch-title-in-response-to-a-lot-of-feedback",
+        "image": "assets/img/cover-08.webp"
+      },
+      {
+        "type": "投资融资",
+        "title": "Firstpoint VC携€5000万基金入场：AI原生游戏的下一个超新星来自土耳其？",
+        "body": "Firstpoint VC宣布成立，首期规模5000万欧元，专注AI驱动的游戏与娱乐初创公司，聚焦土耳其、东欧、东南亚、中亚新兴市场。联席GP Burak Yılmaz（前WePlay Ventures CEO）与Mike Fischer（前Square Enix/Epic/Amazon/微软高管）各拥有30年以上行业经验。两人均受Scopely收购土耳其工作室Loom Games的案例启发，认为波兰、越南等市场正涌现同类机会。顾问团阵容涵盖前Xbox总经理Jen MacLean、前Take-Two AI负责人Luke Dicken、前Riot Games土耳其区负责人Bora Kocyigit。基金将AI定位为产品核心，而非辅助工具，强调「全球相关性」。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "新兴市场游戏初创融资渠道加速机构化，AI原生游戏工作室估值逻辑将在土耳其/东欧/东南亚提前验证",
+        "url": "https://www.gamesindustry.biz/firstpoint-vc-launches-with-50m-fund-to-invest-in-ai-driven-games-and-entertainment-startups",
+        "image": "assets/img/cover-09.webp"
+      },
+      {
+        "type": "项目取消",
+        "title": "Ubisoft取消Animal Crossing式新作Alterra：今年第四款被砍游戏，Montréal持续萎缩",
+        "body": "据Insider Gaming报道，Ubisoft于4月22日内部通知取消代号Alterra的生命模拟器新作——一款带有体素创作元素的类Animal Crossing游戏，已开发约18个月，由Ubisoft Montréal负责、《MindsEye》联合设计师Patrick Redding主导。无直接裁员，员工被分配至其他项目。2026年初Ubisoft已砍掉《波斯王子：时之沙》翻拍和一款《刺客信条》多人游戏，此前Red Storm也停止了游戏研发。CEO Guillemot称「我们正不断评估各阶段项目以确保与战略对齐」，但原创IP孵化能力的持续弱化正成为Ubisoft长期竞争力的隐患。",
+        "source": "GamesIndustry.biz / Insider Gaming",
+        "business_impact": "Ubisoft「大IP续集优先」战略进一步固化，原创IP孵化能力持续弱化，长期创新储备堪忧",
+        "url": "https://www.gamesindustry.biz/ubisoft-reportedly-cancels-life-simulator-project-alterra",
+        "image": "assets/img/cover-10.webp"
+      },
+      {
+        "type": "IP出海",
+        "title": "东映成立Toei Games：《七龙珠》母公司要用全新IP征战全球游戏市场",
+        "body": "东映株式会社宣布成立内部游戏发行品牌Toei Games，将游戏业务定位为公司「新增长支柱」，首款游戏将于4月25日公布。关键策略：Toei Games明确不依托《七龙珠》《海贼王》《美少女战士》《数码宝贝》等现有IP，而是联合日本内外创作者从零孵化全新IP。CEO Yoshimura表示这是「Toei New Wave 2033」中期战略的核心体现，将以视频制作积累的技术与叙事能力赋能游戏。这一策略与同日宣布的Sanrio Games形成对照——Sanrio主打已有IP（Hello Kitty），东映则押注全新叙事资产，两者共同标志着日本传统娱乐公司自建游戏发行能力浪潮的加速到来。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "日本传统娱乐公司集中宣告自建游戏发行能力，「IP持有方直接入场」趋势正加速，挤压第三方授权发行商的生存空间",
+        "url": "https://www.gamesindustry.biz/toei-company-launches-publishing-label-toei-games",
+        "image": "assets/img/cover-11.webp"
+      }
+    ],
+    "marketing": [
+      {
+        "type": "直播游戏里程碑",
+        "title": "《Palia》突破1000万玩家：社区生活模拟MMO的跨平台留存验证报告",
+        "body": "[品牌动作] Singularity 6的社区生活模拟MMO《Palia》官宣玩家总数突破1000万，覆盖PC（2023年8月开放Beta）、Switch（2023年12月）、PlayStation/Xbox（2025年5月）全平台。[社媒反馈] Reddit r/Palia社区欢呼里程碑，大量用户分享游戏时长截图，YouTube评测内容播放量随公告大幅回升。[商业思考] 1000万玩家证明了「温和型生活模拟+MMO社区」赛道的商业可行性——以情感驱动留存而非强数值PVP，是《Palia》在激烈竞争的免费游戏市场的核心差异化策略，对同赛道厂商具有参考价值。",
+        "source": "GamesIndustry.biz / palia.com",
+        "social_metric": "r/Palia里程碑帖获超千赞，Steam评测长期维持「多半好评」",
+        "url": "https://palia.com/news/10-million-players",
+        "image": "assets/img/cover-12.webp"
+      },
+      {
+        "type": "IP泛娱乐",
+        "title": "Sanrio Games正式成立：Hello Kitty的游戏帝国从《Sanrio Party Land》出发",
+        "body": "[品牌动作] 三丽鸥宣布成立自有游戏发行品牌Sanrio Games，三年内推出10款游戏，投入约100亿日元于研发与营销。首款游戏《Sanrio Party Land》将于2026年秋季登陆Switch与Switch 2，第二款预计2027年3月。[社媒反馈] X/Twitter上#SanrioGames话题迅速登上日本游戏社区热榜，海外玩家讨论「Sanrio版Nintendo Party」，YouTube宣传视频24小时播放量预估超50万。[商业思考] Sanrio此前靠授权获得游戏露出，但授权模式天花板清晰——自建发行品牌意味着全链路IP价值自留。CEO明确表示游戏将为Sanrio角色在北美市场的授权商务提供新变现通路，是精准的商业闭环升级。",
+        "source": "GamesIndustry.biz / Bloomberg",
+        "social_metric": "X平台#SanrioGames话题日内讨论量超1.8万条，Sanrio Party Land宣传视频YouTube预估50万+播放",
+        "url": "https://www.gamesindustry.biz/sanrio-establishes-in-house-gaming-brand-sanrio-games",
+        "image": "assets/img/cover-13.webp"
+      }
+    ],
+    "events": [
+      {
+        "type": "劳工合规",
+        "title": "工会起诉Build a Rocket Boy：秘密监控软件事件升级为正式司法行动",
+        "body": "英国独立工人工会（IWGB）正式对《MindsEye》开发商Build a Rocket Boy（BARB）提起法律诉讼，指控其秘密在员工家中设备上安装Teramind监控软件，在未获同意情况下录制员工居家画面，违反《英国数据保护法》及基本劳工尊严。BARB曾承认安装该软件，但称出于安全目的。IWGB认为监控范围超出合理界限。这是BARB继发行商IOI Partners合作终止、CEO公开指控蓄意破坏之后，再遭内部劳工阵线法律压力，公司陷入多线危机。游戏工作室对远程员工的监控合规边界正成为行业新一轮劳工冲突的核心议题。",
+        "source": "GamesIndustry.biz / IWGB",
+        "business_impact": "远程办公监控合规边界将被司法机构明确界定，对全球游戏工作室的HR政策与远程管理规范产生深远影响",
+        "url": "https://www.gamesindustry.biz/union-takes-legal-action-against-build-a-rocket-boy-over-alleged-data-privacy-violations",
+        "image": "assets/img/cover-14.webp"
+      },
+      {
+        "type": "财报",
+        "title": "光荣特库摩FY26财报大幅上调：《宝可梦Pokopia》+《仁王3》驱动普通利润跃增50%",
+        "body": "光荣特库摩宣布上调FY2026（截止2026年3月）合并财报预测：普通利润从370亿日元（2.32亿美元）上调至555亿日元（3.45亿美元），增幅50%，预计创历史新高。营业利润从310亿日元上调至360亿日元（+16.1%）。净销售额微降4.9%（920亿→875亿日元）。核心驱动：《仁王3》2月6日发售，全平台销量突破100万，成系列最快销售纪录；《宝可梦：Pokopia》以「生命模拟+宝可梦」全新品类首秀获得广泛好评，推动Switch 2硬件反弹。公司预计净销售额、普通利润及归母净利润将均创历史新高。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "光荣特库摩证明「差异化IP组合+新品类拓展」的商业韧性；中型日本开发商在AI成本压力下的品质优先路线获得财务背书",
+        "url": "https://www.gamesindustry.biz/koei-tecmo-revises-fy26-results-following-success-of-pokemon-pokopia-and-nioh-3",
+        "image": "assets/img/cover-15.webp"
+      },
+      {
+        "type": "合规监管",
+        "title": "索尼PlayStation英国/爱尔兰启动年龄认证：《英国网络安全法》6月强制执行",
+        "body": "索尼开始向英国和爱尔兰PlayStation用户推送年龄认证，以满足《英国网络安全法（Online Safety Act）》要求。年龄认证目前可选，2026年6月起将成为享有完整通信与内容分享功能的强制前提。未认证用户将失去语音/文字聊天、Discord联动、向YouTube/Twitch直播、分享截图等功能；部分游戏内UGC功能亦将受限。索尼采用与微软Xbox相同的Yoti服务，支持政府证件、面部年龄估算或移动运营商核验三种认证方式。微软Xbox已于2025年7月率先完成类似部署。英国成为全球主要市场中对游戏平台年龄管理要求最严格的地区之一。",
+        "source": "GamesIndustry.biz / PlayStation Support",
+        "business_impact": "英国监管示范效应可能扩散至欧盟DSA框架；平台级年龄核验系统将成为全球主要市场运营合规的基础设施",
+        "url": "https://www.gamesindustry.biz/sony-begins-rolling-out-age-verification-for-playstation-in-uk-and-ireland",
+        "image": "assets/img/cover-16.webp"
+      }
+    ]
+  },
+  "2026-05-01": {
+    "date": "2026-05-01",
+    "vol": 20260501,
+    "weekday": "FRIDAY",
+    "ticker": [
+      "Roblox Q1财报：营收14亿美元+39%，DAU 1.32亿，但年龄验证措施导致全年预期下调",
+      "Epic Games Store正式登陆日本iPhone：MSCA反垄断法落地，苹果被迫开放第三方商店",
+      "Krafton Q1创纪录：营收9.31亿美元同比+57%，PUBG移动端付费用户+17%驱动增长"
+    ],
+    "hero": {
+      "title": "Roblox财报与Epic入日：同一天两条新闻，共同描绘平台经济的分叉路口",
+      "summary": "5月1日，两条截然不同的平台新闻构成了鲜明对照。Roblox发布Q1财报，营收14亿美元（+39%）、DAU 1.32亿（+35%）、月付费用户3100万（+52%），多项指标创历史新高——但公司随即下调全年预期，原因正是其主动推进的年龄验证和家长控制措施带来的用户增速放缓。平台选择以「安全合规」换取「长期可持续性」，这一战略取舍在资本市场引发争议。与此同时，Epic Games Store正式在日本iPhone上线，成为日本《移动软件竞争法》（MSCA）实施后全球首个规模落地的第三方应用商店案例；然而Apple要求5%核心技术佣金+交易追踪，Epic认为这依然是「反竞争行为」并宣布继续与监管机构合作维权。两条新闻合在一起，呈现出2026年平台经济最核心的结构性张力：安全监管倒逼平台主动收缩 vs. 反垄断立法强迫平台被迫开放。Krafton同日发布Q1创纪录财报（+57%），以纯粹的游戏基本面成为这场平台叙事中最安静、最扎实的赢家。",
+      "tags": [
+        "Roblox",
+        "Epic Games",
+        "Krafton",
+        "PUBG",
+        "日本反垄断",
+        "年龄验证",
+        "平台经济"
+      ]
+    },
+    "news": [
+      {
+        "type": "财报",
+        "title": "Roblox Q1财报：营收14亿美元+39%，DAU 1.32亿创新高，年龄验证导致全年预期下调",
+        "body": "Roblox发布2026年Q1财报，多项指标创历史新高：营收14亿美元（同比+39%）、预订额17亿美元（+43%）、DAU 1.32亿（+35%）、月付费用户3100万（+52%）、总参与时长310亿小时（+43%）。但净亏损扩大至2.48亿美元（上年同期2.16亿）。公司随即下调全年预期，预订额全年增速调整至8%-12%、营收增速20%-25%，主要原因是其自去年11月起推行、今年1月全球扩展的强制年龄验证措施带来用户增速放缓。值得关注的是，年龄验证实施后18岁以上用户占验证DAU的26%，美国18-34岁用户DAU和时长同比增长50%，超越所有其他年龄段——成人用户快速增长正是Roblox新战略的核心。公司还宣布6月起将开发者兑换率（DevEx）提高42%，适用于18岁以上年龄验证美国玩家在符合资质游戏中的消费。昨日Roblox还正式推出$5/月的Roblox Plus订阅服务。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "Roblox主动以「合规换增速」的战略取舍标志着UGC平台监管从外部压力转向内部自律，对Roblox竞争对手（Discord、YouTube Games等）构成战略先手压力；DevEx提高42%则是历史性的创作者利益让步",
+        "url": "https://www.gamesindustry.biz/roblox-reports-strong-q1-growth-revises-full-year-forecast-due-to-new-saftey-measures",
+        "image": "assets/img/cover-17.webp"
+      },
+      {
+        "type": "财报",
+        "title": "Krafton Q1创纪录：营收9.31亿美元同比+57%，PUBG移动端付费用户+17%驱动强劲增长",
+        "body": "Krafton发布2026年Q1财报，营收₩1.37万亿韩元（9.31亿美元），同比增长56.9%；营业利润₩5616亿韩元（3.813亿美元）。移动端贡献最大营收份额₩7027亿韩元（4.77亿美元），主要驱动力来自高端内容、IP联动及《PUBG Mobile India》付费用户17%同比增长（得益于服务器升级和内容扩充）。PC端营收₩3639亿韩元（2.471亿美元），由PUBG: Battlegrounds新内容及稳健的直播服务运营支撑。PUBG系列整体实现同比24%营收增长，突破₩1万亿韩元（6.79亿美元）。Krafton重申「AI优先」战略，强调「AI for Game」计划；另据披露，其战略性新作《INZOI》Q1也在拉动收入增量。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "Krafton Q1超预期增长验证了「单一顶级IP（PUBG）+移动端本地化运营」的长线商业模式，对处于IP多元化焦虑中的中韩游戏大厂具有参照意义；《INZOI》的增量信号也是模拟/生活类游戏赛道价值的积极信号",
+        "url": "https://www.gamesindustry.biz/krafton-q1-revenue-up-569-to-931m-driven-by-mobile-content",
+        "image": "assets/img/cover-18.webp"
+      },
+      {
+        "type": "平台政策",
+        "title": "Epic Games Store正式登陆日本iPhone：MSCA反垄断法首个规模落地案例，苹果5%佣金仍被指「反竞争」",
+        "body": "Epic Games Store正式在日本iPhone上线，成为日本《移动软件竞争法》（MSCA）2025年12月生效后首个在日本规模落地的第三方iOS应用商店案例。MSCA要求日本苹果/谷歌开放第三方商店和支付，逻辑与欧盟DMA高度相似。首批上架内容以Epic自家产品为主：Fortnite、Rocket League Sideswipe等。但Epic同时指出，Apple要求开发者支付5%「核心技术佣金」并追踪第三方商店交易，「制造了让开发者望而却步的成本与混乱」，Epic宣布将「继续与监管机构合作，终结反竞争行为」。此举标志着苹果iOS生态强制开放从欧洲延伸至亚洲，对全球应用商店格局具有结构性意义；但Epic的批评表明，MSCA的「开放」远未到Epic理想中的「真正公平竞争」。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "日本iOS第三方商店开放将为全球游戏发行商提供绕过苹果税的新渠道，但5%佣金的存在意味着实际效益低于预期；Epic持续游说监管机构意味着更多法规收紧可能在全球其他市场复制",
+        "url": "https://www.gamesindustry.biz/epic-games-store-launches-on-iphone-in-japan",
+        "image": "assets/img/cover-19.webp"
+      }
+    ],
+    "marketing": [
+      {
+        "type": "技术发布",
+        "title": "Roblox Reality发布：AI视频世界模型把方块游戏变成写实画面，「显著降低高保真图形开发成本」",
+        "body": "[品牌动作] Roblox发布AI驱动的图形升级工具「Roblox Reality」，将AI Video World Models与现有Roblox Cloud及游戏引擎整合，能够在现有方块模型游戏之上生成高保真视觉效果，包括光照、纹理和动态效果的全面升级。演示视频中，人气游戏《Grow A Garden》的方块画面被实时转化为写实级画面效果。官方表示该技术「将显著降低传统高保真图形所需的开发时间、成本和算力」。[社媒反馈] 演示视频在游戏开发者社区引发广泛讨论，部分开发者质疑AI生成画面与原作风格的割裂感，另一些人则认为这将彻底降低UGC游戏的视觉门槛，引发创作者生态的质变。[商业思考] Roblox Reality是Roblox向「成人用户+高保真内容」战略转型的技术支柱之一——在DAU结构中成人占比提升的背景下，视觉品质升级是留住高消费能力用户的必要条件。若大规模落地，将对Unity/UE5等传统引擎在UGC赛道的竞争地位形成压制。",
+        "source": "GamesIndustry.biz",
+        "social_metric": "开发者社区分歧明显：AI画风替换的「割裂感」争议 vs 「UGC视觉革命」乐观预期；Roblox相关话题在X/Twitter游戏开发者圈持续热议",
+        "url": "https://www.gamesindustry.biz/roblox-announces-ai-driven-upscaler-called-roblox-reality",
+        "image": "assets/img/cover-20.webp"
+      }
+    ],
+    "events": [
+      {
+        "type": "奖项",
+        "title": "《Clair Obscur: Expedition 33》拿下Gamescom Latam BIG最佳游戏奖：年度最大黑马持续席卷全球颁奖台",
+        "body": "《Clair Obscur: Expedition 33》在巴西圣保罗举办的Gamescom Latam BIG Festival Awards上斩获最佳游戏及最佳音效两项大奖，开发商Sandfall Interactive登台领奖。这是该游戏继GDC、BAFTA等多个颁奖礼后的又一重量级斩获。BIG奖共设16个类别，作为独立游戏奖项，专注于奖励来自全球（尤其是拉丁美洲）的独立精品游戏。《Clair Obscur》的获奖再次验证了其超越地域和类型边界的高度认可——这款融合欧洲超现实美学与日式回合制战斗的小型工作室作品，已成为2026年上半年最重要的GOTY候选。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "《Clair Obscur》的持续获奖证明了「强叙事+美学独特性」路线在独立游戏商业层面的可行性，对正在布局精品单机赛道的中小发行商具有重要的参照价值",
+        "url": "https://www.gamesindustry.biz/clair-obscur-expedition-33-wins-best-game-at-the-big-festival-awards-at-gamescom-latam",
+        "image": "assets/img/cover-21.webp"
+      }
+    ]
+  },
+  "2026-05-10": {
+    "date": "2026-05-10",
+    "vol": 20260510,
+    "weekday": "SATURDAY",
+    "ticker": [
+      "任天堂FY营收暴涨98.6%至146亿美元，Switch 2首年功劳簿居首；同步宣布9月全球二次涨价$499.99",
+      "索尼Bungie减值$7.65亿、Q4运营利润跌41.6%，Destiny 2与Marathon双双未达预期",
+      "CCP Games更名Fenris Creations完成独立，Google DeepMind以少数股权身份入场",
+      "Rob Fahey评论：Godot数据与Steam营收证明独立游戏正在书写一场慢速革命"
+    ],
+    "hero": {
+      "title": "任天堂146亿美元财报盛世与索尼Bungie减值7.65亿：财报周折射行业双速运行",
+      "summary": "5月8日，游戏行业最重要的两张财报几乎同步亮相。任天堂FY2026全年净销售额同比飙升98.6%至146亿美元，Switch 2首年即成为历史上发货最快的任天堂主机，却同时宣布9月起全球再次上调售价——美国地区Switch 2将从$449.99涨至$499.99。索尼方面，全年G&NS运营利润同比+12%表面稳健，但Bungie引发的约$7.65亿资产减值将Q4运营利润直接拉低41.6%，《Destiny 2》与《Marathon》产品矩阵未达预期成为核心隐患。与此同时，EVE Online开发商CCP Games在完成从Pearl Abyss独立回购（$120M，不足原收购价一半）后更名为Fenris Creations，并宣布与Google DeepMind建立研究合作、后者获得少数股权，标志着AI技术正以股权合作形式渗透顶级游戏IP开发层。周末，GI资深编辑Rob Fahey以Godot引擎数据与Steam长尾营收为支撑发表深度评论：独立游戏不是行业配角，而是一场慢速却持续的结构性革命。",
+      "tags": [
+        "任天堂财报",
+        "Switch 2涨价",
+        "Bungie减值",
+        "Fenris Creations",
+        "独立游戏"
+      ]
+    },
+    "news": [
+      {
+        "type": "财报深析",
+        "title": "任天堂FY销售暴涨98.6%至$14.6B，Switch 2创最速发货纪录却宣告9月再涨价",
+        "body": "任天堂发布FY2026全年财报：净销售额同比+98.6%至约146亿美元，营业利润创历史新高，Switch 2首年出货量远超原Switch同期。然而与财报同步披露的是一项9月1日生效的全球涨价令：美国Switch 2将从$449.99涨至$499.99（+$50），欧洲与加拿大同步上调；日本市场还额外覆盖原版Switch及Nintendo Switch Online订阅服务。官方将原因归结于「市场环境变化」，包括持续的内存元件供应紧张与汇率波动。任天堂总裁古川俊太郎坦言「涨价不足以覆盖所有额外成本」，并寄望于即将上线的游戏阵容「帮助玩家克服这道购买门槛」。FY27预测已将涨价与销量下滑预期纳入模型，Switch 2的商业韧性将在下半年接受最严峻检验。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "Switch 2二次涨价将抑制下半年换机需求，任天堂寄望于Star Fox等游戏软件阵容以内容价值对冲价格阻力",
+        "url": "https://www.gamesindustry.biz/nintendo-fy-sales-soar-986-to-146bn-following-launch-of-switch-2",
+        "image": "assets/img/cover-22.webp"
+      },
+      {
+        "type": "财报冲击",
+        "title": "索尼Bungie减值$7.65亿：Destiny 2与Marathon双线失守，PlayStation Q4利润跌41.6%",
+        "body": "索尼发布FY2026年报：Games & Network Services全年运营利润同比+12%，净销售额持平；但Q4单季运营利润同比大跌41.6%，主因是针对Bungie的约$7.65亿资产减值——官方表示Bungie旗下「含Destiny 2与Marathon在内的产品矩阵未达预期」。这是索尼收购Bungie（2022年，约$36亿）后第二次重大减值，合计减值金额已超过收购价30%。PlayStation 5全年出货同比下滑，SIE CEO Hideaki Nishino在发布会上重点强调AI战略：AI工具将让索尼第一方工作室「把更少时间用在高强度手工任务上，将精力重新投入打造更丰富的世界与玩法」。Naughty Dog、San Diego Studio等已开始实际使用相关工具。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "索尼Bungie并购ROI持续恶化，服务型游戏战略的资本分配逻辑面临投资者的严峻考验",
+        "url": "https://www.gamesindustry.biz/playstation-records-765m-impairment-loss-from-bungie-as-operating-income-falls-416-in-q4",
+        "image": "assets/img/cover-23.webp"
+      },
+      {
+        "type": "并购重塑",
+        "title": "CCP Games更名Fenris Creations完成独立，Google DeepMind以少数股权入场EVE Online",
+        "body": "EVE Online开发商CCP Games正式脱离韩国Pearl Abyss独立运营，更名为Fenris Creations，CEO Hilmar Veigar Pétursson主导以约$120M完成回购——不足Pearl Abyss 2018年约$4.25亿收购价的三分之一。公司同步宣布与Google DeepMind建立研究合作伙伴关系，后者获得少数股权。Pétursson透露独立计划酝酿「两三年」，核心原因是双方战略协同有限。他还明确表示放弃中国市场：「我不打算与中国共产党对抗」。Google DeepMind入股意味着AI研究将被深度整合进EVE Online的宇宙沙盒生态，是游戏AI化从工具层向股权层渗透的最新案例，也为沙盒MMO赛道的长期AI化路线提供了独特参照样本。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "Pearl Abyss的CCP并购以重大亏损收场，AI股权合作正成为顶级沙盒游戏IP提升长期玩法复杂度的新路径",
+        "url": "https://www.gamesindustry.biz/im-not-going-to-fight-the-chinese-communist-party-why-eve-online-firm-ccp-games-rebranded-to-fenris-creations",
+        "image": "assets/img/cover-24.webp"
+      },
+      {
+        "type": "深度评论",
+        "title": "Rob Fahey：Godot引擎数据+Steam长尾营收，独立游戏正在书写一场慢速革命",
+        "body": "GamesIndustry.biz资深编辑Rob Fahey发表深度评论，以Godot引擎用户数显著增长数据与Steam独立游戏营收占比持续攀升为论据，指出行业主流叙事往往被「破坏性革命时刻」所主导，却忽视了独立游戏正在积累的结构性力量。核心论点：大型传统发行商持续收缩之际，独立开发者正在接管「被放弃或忽视的领土」，形成以社区为基础、成本结构截然不同的平行经济体。Godot作为开源引擎的快速崛起——尤其是Unity收费风波后——正在系统性降低创作门槛，使「一人+AI工具」的创作形态具有前所未有的可行性。文章对在大厂裁员浪潮中考虑创业的开发者而言，既是鼓励，也是具备数据支撑的分析框架。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "独立游戏经济体量与韧性被持续低估，Godot生态崛起正在降低创作壁垒，对传统发行商的议价权形成长期结构性压力",
+        "url": "https://www.gamesindustry.biz/indie-games-have-built-a-thriving-economy-in-territory-traditional-publishers-abandoned-or-ignored-opinion",
+        "image": "assets/img/cover-25.webp"
+      }
+    ],
+    "marketing": [
+      {
+        "type": "AI战略发布",
+        "title": "索尼PlayStation公开AI开发战略：Naughty Dog已用，「AI将释放工作室创造力」",
+        "body": "[品牌动作] SIE CEO Hideaki Nishino在财报发布会上首次系统阐述PlayStation AI战略：AI工具将覆盖游戏开发全流程，包括资产生成、渲染优化、NPC行为与内容测试，目标是「减少高强度手工任务，将时间重新投入更丰富的世界与玩法创作」。已确认使用AI工具的工作室包括Naughty Dog与San Diego Studio，索尼早期收购的Cinemersive Labs神经渲染技术将通过VCG（视觉计算组）逐步落地各工作室。[社媒反馈] VGC报道在X平台游戏开发者圈引发激烈讨论，「AI释放创造力还是取代创作者？」成为高频话题，讨论量在24小时内突破500条评论。[商业思考] 索尼是首个将AI战略纳入财报叙事核心的主机平台商，此举将重塑开发者合作预期，并向投资者传达G&NS业务将以AI降本提效为核心增长逻辑。",
+        "source": "VGC / GamesIndustry.biz",
+        "social_metric": "VGC报道24小时X平台评论超500条，「AI取代开发者」话题热度持续居高",
+        "url": "https://www.videogameschronicle.com/news/sony-lays-out-its-ai-plan-for-playstation-we-believe-ai-will-unleash-the-creativity-of-our-studios/",
+        "image": "assets/img/cover-26.webp"
+      }
+    ],
+    "events": [
+      {
+        "type": "财报监管",
+        "title": "任天堂Switch 2涨价深层逻辑：内存短缺+关税+汇率三重夹击，主机定价空间已触底",
+        "body": "任天堂宣布的Switch 2二次涨价具有明确宏观背景：全球DRAM与NAND内存元件价格因AI算力投资过热持续走高，美国关税政策压缩了组装成本腾挪空间，日元持续走弱侵蚀美元营收。古川俊太郎首次公开承认「涨价不足以覆盖所有额外成本」，意味着当前定价决策已处于「亏损控制」而非「利润扩张」逻辑——即便Switch 2出货创纪录，硬件毛利率依然受到严重压缩。「靠软件养硬件」的平台化策略在高通胀环境下正面临系统性压力。从合规视角看，欧盟消费者保护机构已关注游戏主机频繁涨价是否违反承诺定价原则，相关调查预期年内启动，这将对任天堂在欧洲市场的定价自由度形成约束。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "主机硬件定价「成本转嫁」模式在多重宏观压力下已接近极限，将推动平台商加速向数字订阅与服务转型以维持盈利",
+        "url": "https://www.gamesindustry.biz/nintendo-hikes-switch-2-prices-revises-console-costs-in-japan-us-canada-and-europe",
+        "image": "assets/img/cover-27.webp"
+      }
+    ]
+  },
+  "2026-05-11": {
+    "date": "2026-05-11",
+    "vol": 20260511,
+    "weekday": "SUNDAY",
+    "ticker": [
+      "Shift Up宣布自发行《星刃2》脱离索尼，并积极探索首代跨平台扩张",
+      "任天堂股价单周暴跌9%，古川俊太郎首次承认Switch 2涨价「将提高购买门槛」",
+      "Double Fine申请加入CWA工会，成微软旗下又一工会化游戏工作室",
+      "Guerrilla联创Arjan Brussee宣布打造欧洲自主游戏引擎Immense Engine"
+    ],
+    "hero": {
+      "title": "Shift Up脱离索尼独立发行《星刃2》：任天堂股价崩跌9%的同一天，行业格局剧烈震荡",
+      "summary": "5月11日，两则截然不同的新闻共同勾勒出游戏行业正在经历的深层重构。《星刃》开发商Shift Up在Q1财报说明会后宣布：续作将由公司自主发行，不再依赖索尼——此举意味着《星刃》系列将彻底摆脱PlayStation独占框架，「从第一天起就覆盖更广泛的全球受众」。与此同时，任天堂股价在古川俊太郎的财报发言中受到沉重打击：总裁亲口承认Switch 2涨价「将提高购买门槛」，单周股价下跌近9%，年初以来累计跌幅已超34%。同日，《精神歌谣》开发商Double Fine成为微软旗下最新一家工会化工作室，42名员工联合CWA向NLRB提交申请；Guerrilla联创Arjan Brussee则以「欧洲版Unreal Engine」为旗号宣布创立Immense Engine，直指游戏引擎市场的地缘政治真空。",
+      "tags": [
+        "Shift Up自发行",
+        "任天堂股价",
+        "Double Fine工会",
+        "Immense Engine"
+      ]
+    },
+    "news": [
+      {
+        "type": "发行战略",
+        "title": "Shift Up宣告《星刃2》自主发行，脱离索尼：「从第一天起就触达全球受众」",
+        "body": "《星刃》开发商Shift Up在Q1业绩说明会Q&A环节确认，续作《星刃2》将由公司自主发行，不再沿用索尼的独家发行协议。CEO金炯泰表示：「从《星刃2》开始，Shift Up将转向第一方服务模式，这将使我们能够主导体现IP独特性的营销策略，从发布第一天起就触达更广泛的全球受众。」公司同时透露正在「积极探索」初代《星刃》的进一步平台扩张——暗示PC之后或有更多平台登陆。《星刃》2024年4月作为PS5独占发售，2025年6月推出PC版，是索尼迄今商业表现最优的外部发行项目之一，此次分手折射出韩国顶级开发商在全球市场话语权日益增强后对独占生态的重新评估。",
+        "source": "GamesIndustry.biz / VGC",
+        "business_impact": "索尼失去《星刃》系列独占发行权，Shift Up独立化路线将对PlayStation第三方合作生态产生示范效应",
+        "url": "https://www.gamesindustry.biz/stellar-blade-studio-shift-up-breaks-from-publishing-partner-sony-for-high-quality-self-publishing",
+        "image": "assets/img/cover-28.webp"
+      },
+      {
+        "type": "市场震荡",
+        "title": "任天堂股价单周暴跌9%：古川俊太郎亲承Switch 2涨价「将提高购买门槛」",
+        "body": "5月11日，任天堂股价跌幅加速扩大，较五天前下跌近9%，年初以来累计跌幅超34%——直接导火索是总裁古川俊太郎在财报发布会上的一句话：「（Switch 2涨价）将提高购买门槛。」他坦言公司并未详细测算价格变动对销量的具体影响，并将希望寄托于游戏内容：「最重要的是提供价值超越价格的精彩玩法。」Nintendo Switch 2已宣布于9月1日在美国从$449.99涨至$499.99。资本市场的反应远比官方表述悲观：分析师普遍下调全年出货量预期，认为涨价叠加软件阵容薄弱将在圣诞档形成双重压力。任天堂股价的下滑也带动了整个游戏板块的情绪走低。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "市场对Switch 2下半年销量前景大幅悲观定价，任天堂需以强势软件（Star Fox等）在秋季扭转投资者信心",
+        "url": "https://www.gamesindustry.biz/nintendo-share-value-falls-as-president-admits-increased-prices-will-raise-the-barrier-to-purchase",
+        "image": "assets/img/cover-29.webp"
+      },
+      {
+        "type": "工会浪潮",
+        "title": "Double Fine申请加入CWA工会，成微软旗下最新工会化工作室",
+        "body": "《精神歌谣》与《Kiln》开发商Double Fine Productions宣布，42名全职与兼职员工已于5月7日向美国国家劳动关系委员会（NLRB）提交工会申请，寻求微软自愿承认其与传播工人工会（CWA）的组织关系。CWA声明指出，Double Fine选择工会化的目的是「维护并扩展工作室对创意卓越性、工作稳定性和公平工作条件的承诺」。这是微软近年来收购浪潮后旗下第N家工会化工作室，印证了大型游戏集团在劳资关系上面临的系统性压力。Double Fine创始人Tim Schafer此前曾公开表态支持员工组织权利，工作室在行业裁员潮中保持了相对稳定的团队规模。",
+        "source": "GamesIndustry.biz / Game Developer",
+        "business_impact": "微软旗下工作室工会化趋势持续扩散，将影响其在游戏创意产业中的雇主品牌与收购后整合策略",
+        "url": "https://www.gamesindustry.biz/double-fine-productions-is-the-latest-microsoft-subsidiary-to-unionise",
+        "image": "assets/img/cover-30.webp"
+      },
+      {
+        "type": "引擎赛道",
+        "title": "Guerrilla联创Arjan Brussee宣布打造欧洲自主游戏引擎Immense Engine：「没人在做真正欧洲的引擎」",
+        "body": "《地平线》系列开发商Guerrilla Games联创、曾在Epic任职的业界老将Arjan Brussee宣布正在开发新游戏引擎「Immense Engine」，定位为Unreal Engine与Unity的「欧洲替代方案」。他在荷兰播客De Technoloog中表示：「目前没有任何引擎是完全欧洲托管、由欧洲人打造、并符合欧洲法规和准则的。」Immense Engine将遵循GDPR等欧盟数据法规，面向欧洲游戏工作室提供本地化合规能力。这一动向折射出欧洲游戏开发者对Unreal（美国）和Unity（全球化但监管纠纷频发）的双重担忧，也呼应了欧盟推动「数字主权」的宏观政策方向。若能获得欧盟资助支持，Immense Engine或成为继Godot之后最受关注的开源/欧洲引擎新选手。",
+        "source": "GamesIndustry.biz / VGC",
+        "business_impact": "游戏引擎市场的地缘政治化趋势正在加速，欧洲监管合规需求可能催生一个细分但高价值的本土引擎市场",
+        "url": "https://www.gamesindustry.biz/industry-veteran-arjan-brussee-announces-plans-to-build-european-based-games-engine",
+        "image": "assets/img/cover-31.webp"
+      },
+      {
+        "type": "IP版权",
+        "title": "Atari收购初代Wizardry 1-5完整版权，经典RPG血统回归美国",
+        "body": "Atari宣布已从原版权持有方手中获得Wizardry系列前五部作品的「完整且独家权利」，涵盖相关知识产权。Wizardry作为现代CRPG（电脑角色扮演游戏）的奠基系列之一，自1981年起深刻影响了《最终幻想》《女神转生》等日系RPG的设计语言。日本发行商Drecom澄清：其持有的Wizardry 6、7、8版权及全球商标权不在此次交易范围内，并强调「无意出售商标权或其持有的其他Wizardry相关权利」。Atari近年持续通过版权收购重建经典游戏IP矩阵，Wizardry 1-5的回归为其在怀旧CRPG市场建立了重要锚点，也可能为与日本合作伙伴的IP联动创造新空间。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "Atari经典IP复兴战略持续推进，Wizardry版权回归或刺激CRPG复古风潮，对正在制作Wizardry新作的日本工作室形成潜在合作契机",
+        "url": "https://www.gamesindustry.biz/atari-acquires-rights-to-first-five-wizardry-rpgs",
+        "image": "assets/img/cover-32.webp"
+      }
+    ],
+    "marketing": [
+      {
+        "type": "AI工具落地",
+        "title": "索尼详述第一方AI工具落地：Naughty Dog已在用，AI将让工作室「承接更创新的项目」",
+        "body": "[品牌动作] 索尼在企业战略发布会上系统展示PlayStation第一方AI工具应用进展：SIE CEO Hideaki Nishino明确表示AI正在被多个第一方工作室实际使用，包括Naughty Dog与San Diego Studio，具体场景涵盖自动化重复工作流、提升软件工程效率、加速QA测试、3D建模和动画制作。Nishino强调：「人类创造力始终是PlayStation游戏的核心」，AI的目标是放大而非取代创作者。[社媒反馈] GamesIndustry.biz详细拆解报道后，游戏开发者社区在X与Reddit对「Naughty Dog用AI做什么」产生强烈好奇，相关帖文讨论热度持续数日。[商业思考] 索尼以具名工作室+具体场景的方式公开AI战略，远比泛泛而谈更具说服力，是一次向投资者和开发者社区同步传递「AI降本提效」信心的精准营销。",
+        "source": "GamesIndustry.biz",
+        "social_metric": "Reddit r/gamedev 相关帖文单日评论超300条，「Naughty Dog具体用AI做什么」成最高票讨论",
+        "url": "https://www.gamesindustry.biz/sony-maps-out-how-first-party-playstation-studios-are-utilising-ai-tools-during-development",
+        "image": "assets/img/cover-26.webp"
+      },
+      {
+        "type": "平台生态",
+        "title": "Kongregate创始人Jim Greer：Roblox是Flash时代的精神继承者，正在突破儿童标签",
+        "body": "[品牌动作] GamesIndustry.biz对Kongregate创始人Jim Greer进行深度专访。Greer指出Roblox与Kongregate/Newgrounds时代的Flash游戏共享「相似的创作者社区基因」——草根创作者主导、爆款涌现、受众自主发现内容。他特别点出Roblox正在系统性努力突破「低龄用户」的刻板印象，通过支持更高质量的开发者工具和更复杂的游戏类型触达成年玩家群体。[社媒反馈] Roblox官方在X上转发了部分采访内容，Flash怀旧社群与Roblox创作者圈子形成罕见共鸣。[商业思考] Roblox的长期增长命题核心是「能否持留玩家随年龄增长」——Greer的背书从外部视角强化了Roblox平台价值叙事，对其B端创作者招募和广告主拓展均有正向价值。",
+        "source": "GamesIndustry.biz",
+        "social_metric": "Roblox官方X账号转发专访，Flash怀旧社群与Roblox创作者双圈层形成讨论共振",
+        "url": "https://www.gamesindustry.biz/why-the-founder-of-kongregate-believes-that-roblox-is-its-successor",
+        "image": "assets/img/cover-33.webp"
+      }
+    ],
+    "events": [
+      {
+        "type": "劳资动态",
+        "title": "Double Fine工会化：微软游戏帝国劳资重构进行时，创意工作室成下一个工会化前沿",
+        "body": "Double Fine申请工会化是微软收购Activision Blizzard后游戏行业劳资关系重构的最新缩影。此前，ZeniMax旗下工作室（包括Bethesda Game Studios质检部门）、Activision多个部门、Blizzard Albany等均已完成工会化。CWA正在系统性地推动微软游戏部门工会化覆盖率提升，策略清晰：从规模较小、创意文化浓厚的工作室入手，建立先例后再向更大团队延伸。对微软而言，旗下工会化工作室的劳动合同谈判将增加运营成本和灵活性约束，但拒绝承认工会在当前政治环境下代价更高。游戏行业的工会化浪潮与整个科技行业的趋势形成共鸣，2026年将是观察「工会化是否影响游戏质量和发布节奏」的关键验证年份。",
+        "source": "GamesIndustry.biz / Game Developer",
+        "business_impact": "游戏行业工会化覆盖面持续扩大，微软需建立更系统的劳资谈判机制，或影响旗下工作室的创意决策速度与成本结构",
+        "url": "https://www.gamesindustry.biz/double-fine-productions-is-the-latest-microsoft-subsidiary-to-unionise",
+        "image": "assets/img/cover-30.webp"
+      }
+    ]
+  },
+  "2026-05-13": {
+    "date": "2026-05-13",
+    "vol": 20260513,
+    "weekday": "TUESDAY",
+    "ticker": [
+      "Capcom第九年连续盈利，《生化危机Requiem》推动全年销量创纪录5907万份",
+      "前网易高管朱骁融资$1亿创立GreaterThan Group，旗下签入《星球大战》《使命召唤》老将",
+      "MercurySteam（《火焰之刃》）正式启动裁员，《INDIKA》开发商融资$500万保持独立",
+      "华纳兄弟Q1游戏收入暴跌30%，财报信对游戏业务只字不提"
+    ],
+    "hero": {
+      "title": "Capcom第九年连续盈利封神，与此同时华纳游戏收入崩跌30%且财报隐而不报",
+      "summary": "5月13日是2026财报周的最后一个密集披露日，最强对比来自两个极端：Capcom发布FY2026年报，实现有史以来第九个连续利润增长财年，数字内容销售额+15.3%至$9.14亿，全年游戏销量5907万份创公司历史纪录——驱动力是2月底发售的《生化危机：Requiem》及生化系列强健的目录复购。而华纳兄弟探索在Q1财报中对游戏业务再次「选择性失明」：游戏收入同比暴跌30%，内容支出削减43%，但致股东信中对游戏只字不提，取而代之的是对HBO Max和影视业务的重点强调。同日，前网易高管朱骁宣布创立GreaterThan Group，撬动$1亿资金投向三家工作室：由《KOTOR》《质量效应》导演Casey Hudson领衔的Arcanaut Studios（在研《星球大战：旧共和国的命运》）、由《使命召唤》总监David Vonderhaar主导的BulletFarm，以及东京MAGship。",
+      "tags": [
+        "Capcom财报",
+        "生化危机Requiem",
+        "华纳兄弟游戏",
+        "GreaterThan Group",
+        "MercurySteam裁员"
+      ]
+    },
+    "news": [
+      {
+        "type": "财报丰收",
+        "title": "Capcom第九年连续盈利：《生化危机Requiem》推动全年销量5907万创历史纪录",
+        "body": "Capcom发布FY2026年报，实现第九个连续利润增长财年。全年净销售额+15.2%至¥1893亿（约$12亿），数字内容部门销售额+15.3%至¥1442亿（$9.14亿），营业利润+8.4%至¥706亿（$4.47亿）。全年游戏销量达5907万份，同比增加710万份，创公司历史新高。核心驱动是2026年2月27日发售的《生化危机：Requiem》——首月销量已超过《生化危机4》重制版同期，生化系列目录复购持续贡献稳健长尾收入。FY2027展望：Capcom预期净销售额继续增长，旗下大作管线保密但市场普遍预期将有新《怪物猎人》或《街头霸王》续作公布。Capcom模式——IP驱动、成本控制、PC/主机双线布局——正在成为日本AAA厂商对抗行业逆风的最优参照系。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "Capcom已成为日本上市游戏公司中财务表现最稳定的范本，生化危机IP的持久商业弹性印证了高质量单机内容对抗订阅化压力的可行路径",
+        "url": "https://www.gamesindustry.biz/capcom-secures-ninth-consecutive-year-of-profit-boosted-by-resident-evil-requiem",
+        "image": "assets/img/cover-34.webp"
+      },
+      {
+        "type": "行业整合",
+        "title": "前网易高管朱骁融资$1亿创立GreaterThan Group：《星球大战》《使命召唤》老将联手出山",
+        "body": "前网易北美高管Simon Zhu（朱骁）宣布创立游戏控股公司GreaterThan Group（GTG），已获$4000万确定投资及约$6000万追加承诺，合计$1亿。GTG首批投资三家工作室：①Arcanaut Studios（加拿大埃德蒙顿），由《星球大战：旧共和国骑士团》与《质量效应》三部曲游戏总监Casey Hudson领衔，在研新作《星球大战：旧共和国的命运》已于2025年TGA首曝；②BulletFarm（洛杉矶），由《使命召唤》创意总监David Vonderhaar主导；③MAGship（东京），由《游戏王》系列资深制作人领衔。GTG定位为「支持世界级游戏人才创作原创新IP」的新型发行+投资混合体，朱骁的网易背景与三位创始人各自的顶级IP从业经历构成独特组合，是游戏行业「高管出走创业+资本赋能」新范式的最新力作。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "GreaterThan Group集结了三位一线IP开发者，若旗下游戏商业成功将验证「顶级创作人+灵活资本结构」对抗大厂收购体系的可行性",
+        "url": "https://www.gamesindustry.biz/former-netease-exec-simon-zhu-secures-100m-to-launch-greaterthan-group",
+        "image": "assets/img/cover-35.webp"
+      },
+      {
+        "type": "裁员风暴",
+        "title": "MercurySteam启动裁员程序：《火焰之刃》后又一西班牙老牌工作室陷入困境",
+        "body": "西班牙知名工作室MercurySteam宣布「启动员工调整程序」，CEO表示这是「困难而痛苦的决定」，是游戏行业「项目开发周期」的必然结果。MercurySteam成立于2002年，曾与American McGee、Clive Barker和科乐美《恶魔城》系列合作，2025年发布了动作RPG《火焰之刃》。此次裁员是继《火焰之刃》发售后项目周期结束、新项目正式立项前的人员调整——这一模式在中等体量工作室中高度普遍，但在当前行业寒冬的背景下每一次裁员都引发高度关注。MercurySteam是近期欧洲独立/AA工作室裁员潮中的最新案例，显示出中等体量工作室「项目结束=裁员」的脆弱商业结构亟需改变。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "欧洲AA工作室「项目驱动型」人员结构的脆弱性再次暴露，持续稳定的IP管线是工作室避免大起大落的唯一路径",
+        "url": "https://www.gamesindustry.biz/mercurysteam-initiates-a-workforce-adjustment-process",
+        "image": "assets/img/cover-36.webp"
+      },
+      {
+        "type": "独立融资",
+        "title": "《INDIKA》开发商Odd Meter融资$500万：用资本换跑道，保持创意独立",
+        "body": "俄罗斯独立工作室Odd Meter宣布完成$500万融资，由Gem Capital和Autotelic Ventures领投，用于下一款游戏的研发及团队扩张，同时承诺「保持创意独立」。《INDIKA》是Odd Meter的处女作，以19世纪俄罗斯修女为主角的叙事游戏，凭借深刻的宗教与哲学主题获得压倒性的媒体好评。CEO Dmitry Svetlow表示本轮融资将给工作室「足够的跑道扩充团队并专注于打造下一款游戏」。在游戏行业VC热情持续降温的2026年，$500万规模的单一IP创意工作室融资难能可贵，折射出《INDIKA》在叙事游戏圈积累的高质量口碑正在转化为真实的资本信任。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "高口碑叙事独立游戏能够撬动VC资金的持续验证，为追求「小而精」路线的独立工作室提供了重要参照",
+        "url": "https://www.gamesindustry.biz/indika-dev-odd-meter-raises-5m-to-fund-next-project",
+        "image": "assets/img/cover-37.webp"
+      }
+    ],
+    "marketing": [
+      {
+        "type": "独立爆款",
+        "title": "《Mouse: P.I. For Hire》月内回收全部发行成本，PlaySide上调全年营收预期至$36-38M",
+        "body": "[品牌动作] 澳大利亚上市游戏公司PlaySide在投资者简报中宣布，4月发售的1930年代卡通风格射击游戏《Mouse: P.I. For Hire》已「回收全部发行与营销成本」，且「持续强劲的销售表现」推动公司将FY26全年营收预期从$3470万上调至$3600-3800万，创公司历史营收纪录$6460万。[社媒反馈] 游戏在X和Reddit保持持续的玩家讨论热度，「Fleischer Studios风格+第一人称射击」的视觉卖点成为社媒上最高频转发内容。[商业思考] 《Mouse》的快速回本印证了「独特美术风格+类型融合」的差异化定位在独立射击市场依然有效；PlaySide作为上市小型发行商，一款游戏带动整体营收上调的案例为业界提供了「发行商押注单一精品」的正向参照。",
+        "source": "GamesIndustry.biz",
+        "social_metric": "PlaySide营收上调公告后股价单日上涨，社媒话题「Mouse PI售出多少份」持续热搜",
+        "url": "https://www.gamesindustry.biz/mouse-pi-for-hire-publisher-playside-recoups-all-expenses-since-april-launch",
+        "image": "assets/img/cover-38.webp"
+      }
+    ],
+    "events": [
+      {
+        "type": "财报监管",
+        "title": "华纳兄弟Q1游戏收入暴跌30%，致股东信对游戏业务选择性失明",
+        "body": "华纳兄弟探索（WBD）发布2026年Q1财报：游戏业务收入同比暴跌30%（剔除汇率因素），游戏内容支出减少43%，「主要由于目录收入下降」。然而在CEO发给股东的信中，WBD再次对游戏业务只字不提，将全部篇幅用于HBO Max全球扩张、影视业务回归行业领导地位和广播网络优化。WBD游戏部门当前的困境：《霍格沃茨：遗产》2023年爆发后无可接续的重磅新作，《自杀小队》《多弦英雄》的失败留下深层体质问题，旗下Monolith等工作室的新作时间表不透明。「财报失语」是WBD对游戏业务态度的最清晰信号：游戏已不再是战略优先级，但完全退出又会引发IP资产价值质疑，管理层陷入两难。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "WBD游戏业务处于战略真空期，DC/《哈利·波特》等顶级IP的游戏化授权策略或将成为其下一步唯一出路",
+        "url": "https://www.gamesindustry.biz/warner-bros-discovery-once-again-glosses-over-gaming-business-in-q1-2026-financials",
+        "image": "assets/img/cover-39.webp"
+      },
+      {
+        "type": "裁员并购",
+        "title": "Night Street Games《Last Flag》惨败裁员：英雄射击品类2026年最新落败案例",
+        "body": "在公开宣称「不会就此消失」仅数日后，Night Street Games制作人Jonathan Jelinek在LinkedIn上确认了团队裁员，原因是《Last Flag》「未能实现我们预期的财务成功」。《Last Flag》是一款英雄射击游戏，于几周前刚刚发布并随即暂停新内容开发。Jelinek表示「一些极具才华的开发者受到影响」，并向外界推荐受影响的虚幻引擎开发者。这是继多款英雄射击游戏相继停服或裁员后，2026年该品类的最新落败案例。英雄射击市场的高度头部集中（《守望先锋》《Valorant》垄断90%以上的市场份额）使得新进入者几乎没有存活空间，「发布即失败」的循环正在加速消耗这一赛道的创业信心。",
+        "source": "GamesIndustry.biz",
+        "business_impact": "英雄射击品类的高壁垒与极低成功率进一步证实，新入局者需要颠覆性差异化而非「更好的执行」才能在该赛道生存",
+        "url": "https://www.gamesindustry.biz/night-street-games-cuts-jobs-after-last-flag-fails-to-achieve-the-financial-success-we-anticipated",
+        "image": "assets/img/cover-40.webp"
+      }
+    ]
+  },
+  "_meta": {
+    "mode": "showcase",
+    "edition": "Sample Edition · 2026 Q2",
+    "trends": [
+      {
+        "type": "社媒情报站",
+        "title": "社媒情报站 — 本周趋势速报",
+        "source": "Meme Trend Hunter",
+        "date": "2026-04-22",
+        "meme_trends": [
+          {
+            "game": "崩坏星穹铁道",
+            "trend_name": "官方造梗：银狼 vs 螺丝咕姆动画短片",
+            "hotness": "爆款",
+            "url": "https://anitrendz.net/news/2026/04/21/honkai-star-rail-drops-silver-wolf-vs-screwllum-animated-short/",
+            "publish_date": "2026-04-21",
+            "ai_question": "这种「官方下场做高质量剧情短篇」的整活形式，是否比常规 PV 更能激发核心玩家二创欲望？能否考虑作为长线社区促活手段？"
+          },
+          {
+            "game": "绝区零",
+            "trend_name": "Caesar King 专属卡点舞蹈 TikTok 挑战",
+            "hotness": "高热度",
+            "url": "https://www.tiktok.com/@caesar.king53/video/7629889694796598536",
+            "publish_date": "2026-04-18",
+            "ai_question": "绝区零角色设计天然契合 TikTok 舞蹈趋势。发行团队是否可在版本预热期，主动释出官方动作库供达人低门槛使用？"
+          },
+          {
+            "game": "原神",
+            "trend_name": "更新震惊体：They Added THIS?! 夸张吐槽向",
+            "hotness": "较高",
+            "url": "https://www.tiktok.com/@masyu_yuu/video/7630043471679687943",
+            "publish_date": "2026-04-18",
+            "ai_question": "海外玩家对新功能或特定彩蛋的「夸张反应」往往自带流传度。同类产品在系统更新宣发时，能否预先埋设轻度「槽点」引导讨论？"
+          },
+          {
+            "game": "崩坏星穹铁道",
+            "trend_name": "Cosplay 轻量化整活：花火 (Sparkle) 短频",
+            "hotness": "圈层热议",
+            "url": "https://www.instagram.com/reel/DXMHwPaDSdo/",
+            "publish_date": "2026-04-16",
+            "ai_question": "相比重度服化道大片，15秒内配合流行热梗音频的「轻度Coser短视频」往往更出圈。在 KOL 激励计划中，是否应为短平快类分配特定激励档位？"
+          },
+          {
+            "game": "崩坏星穹铁道",
+            "trend_name": "「狼尊归位」跨平台爆火：银狼 LV.999 情感叙事",
+            "hotness": "爆款 (B站168万播放 / 小红书8110赞)",
+            "url": "https://www.bilibili.com/video/BV13NQLBdEAs/",
+            "publish_date": "2026-04-15",
+            "ai_question": "「狼尊归位」已成为4.2版本的跨平台统一情感关键词，「三年之期已至」叙事框架在B站/小红书/X同步发酵。品牌方若顺势承接这一共识词，能否放大长尾传播效应？"
+          },
+          {
+            "game": "崩坏星穹铁道",
+            "trend_name": "刃「老妈子」反差人设梗——版本开服期上升中",
+            "hotness": "上升中 (小红书4052赞)",
+            "url": "",
+            "publish_date": "2026-04-19",
+            "ai_question": "刃的「老妈子」反差人设在连续周期监测中保持4000+点赞，处于传播峰值期。版本开服后3-5天往往是承接与放大该类话题的关键窗口。"
+          },
+          {
+            "game": "崩坏星穹铁道",
+            "trend_name": "MAPPA动画企划引爆社区：「MAPPA来了」品质背书效应",
+            "hotness": "热门 (B站39.5万播放)",
+            "url": "https://www.bilibili.com/video/BV1EhQPBuE8N/",
+            "publish_date": "2026-04-10",
+            "ai_question": "「MAPPA来了」在二次元圈有独特的品质背书意义，引发玩家「现状」系列视频大量发布。这类顶级动画厂牌联动信号，在二次元核心圈层中具备极高的事件营销放大价值。"
+          },
+          {
+            "game": "崩坏星穹铁道",
+            "trend_name": "「以角色口吻教攻略」UGC格式兴起",
+            "hotness": "热门 (B站20.9万播放)",
+            "url": "https://www.bilibili.com/video/BV1erdJBHE47/",
+            "publish_date": "2026-04-18",
+            "ai_question": "「孩子们，银狼教给你们的抽卡小寄巧」以角色视角做攻略的UGC格式正在兴起。以高人气角色口吻包装版本开服指引，往往比传统公告更具传播力。"
+          },
+          {
+            "game": "崩坏星穹铁道",
+            "trend_name": "「999<1000」纯文字标题梗：简洁即是力量",
+            "hotness": "热门 (小红书3362赞)",
+            "url": "",
+            "publish_date": "2026-04-09",
+            "ai_question": "纯文字「999<1000」用数学逻辑包装版本话题，引发强好奇心。这类「标题即梗」的极简内容形态，在小红书的传播效率是否高于图文详解？"
+          }
+        ]
+      }
+    ]
+  }
+}
