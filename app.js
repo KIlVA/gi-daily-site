@@ -1,3 +1,11 @@
+const CONFIG = window.SITE_CONFIG || {
+  brand: { lines: ['DAILY', 'BRIEF'], title: 'Daily Brief', editionNote: 'Static Sample Edition' },
+  theme: {},
+  data: { issues: 'data/database.json', releases: 'data/releases_calendar.json' },
+  nav: [{ id: 'home', page: 'home', label: '首页', en: 'BRIEF' }],
+  structuredTags: [],
+};
+
 let db = {};
 let currentData = null;
 let allIssues = [];
@@ -5,29 +13,37 @@ let globalReleases = [];
 let showcaseTrends = [];
 
 let calendarYear = 2026;
-let calendarMonth = 4; // 0-indexed, synced on loadIssue
+let calendarMonth = 4;
+let currentTabId = 'home';
 let currentFeedCategory = 'news';
 let currentFeedIssueFilter = 'all';
 let currentPlatformFilter = 'all';
 let currentReleaseMonthFilter = 'all';
 
 const DATE_KEY_RE = /^\d{4}-\d{2}-\d{2}$/;
-const BODY_TAG_CONFIG = {
-  '品牌动作': { en: 'BRAND', cls: 'body-tag-brand' },
-  '社媒反馈': { en: 'SOCIAL', cls: 'body-tag-social' },
-  '商业思考': { en: 'INSIGHT', cls: 'body-tag-insight' },
-};
-const BODY_TAG_RE = /\[(品牌动作|社媒反馈|商业思考)\]/;
+const STRUCTURED_TAGS = Array.isArray(CONFIG.structuredTags) ? CONFIG.structuredTags : [];
+const TAG_MAP = Object.fromEntries(STRUCTURED_TAGS.map(t => [t.key, t]));
+const TAG_PATTERN = STRUCTURED_TAGS.length
+  ? new RegExp(`\\[(${STRUCTURED_TAGS.map(t => escapeRegExp(t.key)).join('|')})\\]`)
+  : null;
+const TAG_SPLIT_RE = STRUCTURED_TAGS.length
+  ? new RegExp(`(?=\\[(?:${STRUCTURED_TAGS.map(t => escapeRegExp(t.key)).join('|')})\\])`)
+  : null;
+const TAG_CAPTURE_RE = STRUCTURED_TAGS.length
+  ? new RegExp(`^\\[(${STRUCTURED_TAGS.map(t => escapeRegExp(t.key)).join('|')})\\]([\\s\\S]*)`)
+  : null;
 
 document.addEventListener('DOMContentLoaded', () => {
+  applySiteConfig();
+
   Promise.all([
-    fetch('data/database.json').then(r => {
+    fetch(CONFIG.data.issues).then(r => {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return r.json();
     }),
-    fetch('data/releases_calendar.json')
-      .then(r => (r.ok ? r.json() : []))
-      .catch(() => []),
+    CONFIG.data.releases
+      ? fetch(CONFIG.data.releases).then(r => (r.ok ? r.json() : [])).catch(() => [])
+      : Promise.resolve([]),
   ])
     .then(([dbData, releasesData]) => {
       db = dbData || {};
@@ -45,14 +61,13 @@ document.addEventListener('DOMContentLoaded', () => {
       initNavigation();
       initBackToTop();
 
-      if (allIssues.length > 0) {
-        loadIssue(allIssues[0]);
-      }
+      applyHashState();
+      window.addEventListener('hashchange', applyHashState);
 
       const loader = document.getElementById('global-loader');
       if (loader) {
         loader.style.opacity = '0';
-        setTimeout(() => { loader.style.display = 'none'; }, 350);
+        setTimeout(() => { loader.style.display = 'none'; }, 250);
       }
     })
     .catch(err => {
@@ -61,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (loader) {
         loader.innerHTML =
           '<div style="text-align:center;line-height:1.9;padding:24px;">' +
-          '<div style="font-size:18px;color:#EF4444;margin-bottom:8px;">DATA LOAD FAILED</div>' +
+          '<div style="font-size:16px;color:#DC2626;margin-bottom:8px;">DATA LOAD FAILED</div>' +
           '<div style="font-family:var(--font-sans);font-size:13px;font-weight:400;color:var(--text-secondary);">' +
           '请通过本地静态服务器访问（例如 <code>python -m http.server 8000</code>），不要直接用 <code>file://</code> 打开。' +
           '</div></div>';
@@ -69,14 +84,123 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+function applySiteConfig() {
+  const { brand = {}, theme = {}, nav = [] } = CONFIG;
+  if (brand.title) document.title = brand.title;
+  if (theme.accent) document.documentElement.style.setProperty('--accent', theme.accent);
+  if (theme.heroBg) document.documentElement.style.setProperty('--hero-bg', theme.heroBg);
+
+  const logoHtml = (brand.lines || ['DAILY', 'BRIEF']).map(escapeHtml).join('<br>');
+  const brandLogo = document.getElementById('brand-logo');
+  const footerLogo = document.getElementById('footer-logo');
+  if (brandLogo) brandLogo.innerHTML = logoHtml;
+  if (footerLogo) footerLogo.innerHTML = logoHtml;
+
+  const editionEl = document.getElementById('hero-edition');
+  if (editionEl) editionEl.textContent = brand.editionNote || '';
+
+  const footerNote = document.getElementById('footer-note');
+  if (footerNote) footerNote.textContent = brand.editionNote || '';
+
+  const footerRepo = document.getElementById('footer-repo');
+  if (footerRepo) {
+    if (brand.repoUrl) {
+      footerRepo.href = brand.repoUrl;
+      footerRepo.textContent = `${brand.repoLabel || 'GitHub'} ↗`;
+    } else {
+      footerRepo.style.display = 'none';
+    }
+  }
+
+  const navEl = document.getElementById('primary-nav');
+  if (navEl) {
+    navEl.innerHTML = nav
+      .map((item, idx) => {
+        const catAttr = item.cat ? ` data-cat="${escapeAttr(item.cat)}"` : '';
+        const enHtml = item.en ? `<span class="nav-en">${escapeHtml(item.en)}</span>` : '';
+        return (
+          `<button type="button" class="nav-item${idx === 0 ? ' active' : ''}" ` +
+          `data-id="${escapeAttr(item.id)}" data-page="${escapeAttr(item.page)}"${catAttr}>` +
+          `<span>${escapeHtml(item.label)}</span>${enHtml}</button>`
+        );
+      })
+      .join('');
+  }
+}
+
+function parseHash() {
+  const raw = window.location.hash.replace(/^#/, '');
+  return new URLSearchParams(raw);
+}
+
+function syncHash() {
+  const params = new URLSearchParams();
+  if (currentTabId && currentTabId !== 'home') params.set('tab', currentTabId);
+  if (currentData && allIssues.length && currentData.date !== allIssues[0]) {
+    params.set('issue', currentData.date);
+  }
+  const activeCfg = (CONFIG.nav || []).find(n => n.id === currentTabId);
+  const activePage = activeCfg ? activeCfg.page : 'home';
+  if (activePage === 'feed' && currentFeedIssueFilter !== 'all') {
+    params.set('filter', currentFeedIssueFilter);
+  }
+  if (activePage === 'releases') {
+    if (currentReleaseMonthFilter !== 'all') params.set('month', currentReleaseMonthFilter);
+    if (currentPlatformFilter !== 'all') params.set('platform', currentPlatformFilter);
+  }
+  const qs = params.toString();
+  const target = qs ? `#${qs}` : window.location.pathname + window.location.search;
+  history.replaceState(null, '', target);
+}
+
+function applyHashState() {
+  const params = parseHash();
+  const reqIssue = params.get('issue');
+  const issueToLoad = (reqIssue && db[reqIssue]) ? reqIssue : allIssues[0];
+  if (issueToLoad) loadIssue(issueToLoad, false);
+
+  const reqFilter = params.get('filter');
+  currentFeedIssueFilter = (reqFilter && db[reqFilter]) ? reqFilter : 'all';
+  const feedFilterEl = document.getElementById('feed-issue-filter');
+  if (feedFilterEl) feedFilterEl.value = currentFeedIssueFilter;
+
+  const reqMonth = params.get('month');
+  currentReleaseMonthFilter = reqMonth || 'all';
+  const monthEl = document.getElementById('release-month-filter');
+  if (monthEl) {
+    monthEl.value = currentReleaseMonthFilter;
+    if (monthEl.value !== currentReleaseMonthFilter) {
+      currentReleaseMonthFilter = 'all';
+      monthEl.value = 'all';
+    }
+  }
+
+  const reqPlatform = params.get('platform');
+  currentPlatformFilter = reqPlatform || 'all';
+  const platEl = document.getElementById('platform-filter');
+  if (platEl) {
+    platEl.value = currentPlatformFilter;
+    if (platEl.value !== currentPlatformFilter) {
+      currentPlatformFilter = 'all';
+      platEl.value = 'all';
+    }
+  }
+
+  const tabId = params.get('tab') || 'home';
+  const targetNav =
+    document.querySelector(`.nav-item[data-id="${CSS.escape(tabId)}"]`) ||
+    document.querySelector('.nav-item[data-page="home"]');
+  if (targetNav) switchPage(targetNav, false);
+}
+
 function initIssueSelector() {
   const sel = document.getElementById('issue-selector');
   if (!sel) return;
   sel.innerHTML = allIssues
-    .map(date => `<option value="${date}">VOL.${db[date].vol} | ${date}</option>`)
+    .map(date => `<option value="${date}">${date} (VOL.${db[date].vol})</option>`)
     .join('');
   sel.addEventListener('change', e => {
-    loadIssue(e.target.value);
+    loadIssue(e.target.value, true);
   });
 }
 
@@ -84,11 +208,12 @@ function initFeedIssueFilter() {
   const sel = document.getElementById('feed-issue-filter');
   if (!sel) return;
   sel.innerHTML =
-    `<option value="all">All Sample Issues (${allIssues.length})</option>` +
-    allIssues.map(d => `<option value="${d}">VOL.${db[d].vol} · ${d}</option>`).join('');
+    `<option value="all">全部样刊 (${allIssues.length}期)</option>` +
+    allIssues.map(d => `<option value="${d}">${d} (VOL.${db[d].vol})</option>`).join('');
   sel.addEventListener('change', e => {
     currentFeedIssueFilter = e.target.value;
     renderFeed(currentFeedCategory);
+    syncHash();
   });
 }
 
@@ -97,11 +222,12 @@ function initReleaseFilters() {
   if (monthSel) {
     const months = [...new Set(globalReleases.map(r => (r.date || '').slice(0, 7)).filter(Boolean))].sort();
     monthSel.innerHTML =
-      `<option value="all">All Months (${globalReleases.length})</option>` +
+      `<option value="all">全部月份 (${globalReleases.length})</option>` +
       months.map(m => `<option value="${m}">${m}</option>`).join('');
     monthSel.addEventListener('change', e => {
       currentReleaseMonthFilter = e.target.value;
       renderReleases();
+      syncHash();
     });
   }
 
@@ -110,6 +236,7 @@ function initReleaseFilters() {
     platSel.addEventListener('change', e => {
       currentPlatformFilter = e.target.value;
       renderReleases();
+      syncHash();
     });
   }
 }
@@ -125,25 +252,23 @@ function initBackToTop() {
   });
 }
 
-function switchPage(navEl) {
+function switchPage(navEl, shouldSyncHash = true) {
   document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
   navEl.classList.add('active');
 
+  currentTabId = navEl.getAttribute('data-id') || 'home';
   const pageId = navEl.getAttribute('data-page');
-  document.querySelectorAll('.page').forEach(p => {
-    p.classList.remove('active');
-  });
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+
   const activePage = document.getElementById('page-' + pageId);
-  if (activePage) {
-    void activePage.offsetWidth;
-    activePage.classList.add('active');
-  }
+  if (activePage) activePage.classList.add('active');
 
   if (pageId === 'feed') {
     currentFeedCategory = navEl.getAttribute('data-cat');
+    const cfgItem = (CONFIG.nav || []).find(n => n.id === currentTabId);
     const titleEl = document.getElementById('feed-title');
-    if (titleEl) {
-      titleEl.innerHTML = navEl.textContent.replace(/([A-Za-z\s]+)$/, '<span class="en-part">$1</span>');
+    if (titleEl && cfgItem) {
+      titleEl.innerHTML = `${escapeHtml(cfgItem.label)} <span class="en-part">${escapeHtml(cfgItem.en || '')}</span>`;
     }
     renderFeed(currentFeedCategory);
   } else if (pageId === 'releases') {
@@ -151,12 +276,16 @@ function switchPage(navEl) {
   } else if (pageId === 'meme') {
     renderMemeFeed();
   }
-  window.scrollTo({ top: 0, behavior: 'instant' });
+
+  if (shouldSyncHash) {
+    syncHash();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
 }
 
 function initNavigation() {
   document.querySelectorAll('.nav-item').forEach(el => {
-    el.addEventListener('click', () => switchPage(el));
+    el.addEventListener('click', () => switchPage(el, true));
   });
 
   const brandLogo = document.getElementById('brand-logo');
@@ -164,7 +293,7 @@ function initNavigation() {
     brandLogo.addEventListener('click', e => {
       e.preventDefault();
       const homeNav = document.querySelector('.nav-item[data-page="home"]');
-      if (homeNav) switchPage(homeNav);
+      if (homeNav) switchPage(homeNav, true);
     });
   }
 
@@ -180,21 +309,15 @@ function initNavigation() {
   });
 }
 
-function loadIssue(dateStr) {
+function loadIssue(dateStr, shouldSyncHash = true) {
   currentData = db[dateStr];
   if (!currentData) return;
 
   const sel = document.getElementById('issue-selector');
   if (sel) sel.value = dateStr;
 
-  const tickerItems = currentData.ticker || [];
-  if (tickerItems.length > 0) {
-    document.getElementById('ticker-inner').innerHTML =
-      `VOL.${currentData.vol} <span>|</span> ` + tickerItems.join(' <span>|</span> ');
-  }
-
   const metaEl = document.getElementById('hero-meta');
-  if (metaEl) metaEl.textContent = `${currentData.date} / ${currentData.weekday}`;
+  if (metaEl) metaEl.textContent = `${currentData.date} ${currentData.weekday || ''}`.trim();
 
   const volEl = document.getElementById('hero-vol');
   if (volEl) volEl.textContent = `VOL.${currentData.vol}`;
@@ -209,7 +332,7 @@ function loadIssue(dateStr) {
     const tagsEl = document.getElementById('hero-tags');
     if (tagsEl) {
       tagsEl.innerHTML = (currentData.hero.tags || [])
-        .map(t => `<span class="tag">${stripEmoji(t)}</span>`)
+        .map(t => `<span class="tag">${escapeHtml(stripEmoji(t))}</span>`)
         .join('');
     }
   }
@@ -219,6 +342,8 @@ function loadIssue(dateStr) {
   calendarMonth = m - 1;
   renderCalendar(calendarYear, calendarMonth);
   renderHomeFeed();
+
+  if (shouldSyncHash) syncHash();
 }
 
 function stripEmoji(str) {
@@ -227,24 +352,37 @@ function stripEmoji(str) {
     .trim();
 }
 
+function escapeRegExp(str) {
+  return String(str).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
 function escapeAttr(str) {
-  return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  return escapeHtml(str).replace(/"/g, '&quot;');
 }
 
 function formatBodyWithTags(body) {
-  if (!body || !BODY_TAG_RE.test(body)) return { html: body || '', hasStructure: false };
+  if (!body || !TAG_PATTERN || !TAG_PATTERN.test(body)) {
+    return { html: body || '', hasStructure: false };
+  }
 
-  const parts = body.split(/(?=\[(?:品牌动作|社媒反馈|商业思考)\])/);
+  const parts = body.split(TAG_SPLIT_RE);
   let html = '<div class="body-tagged">';
   parts.forEach(part => {
-    const m = part.match(/^\[(品牌动作|社媒反馈|商业思考)\]([\s\S]*)/);
+    const m = part.match(TAG_CAPTURE_RE);
     if (m) {
       const tagName = m[1];
       const content = m[2].trim();
-      const cfg = BODY_TAG_CONFIG[tagName];
+      const cfg = TAG_MAP[tagName] || { en: '' };
       html +=
-        `<div class="body-tag-section ${cfg.cls}">` +
-        `<div class="body-tag-label"><span class="tag-cn">${tagName}</span><span class="tag-en">${cfg.en}</span></div>` +
+        `<div class="body-tag-section">` +
+        `<div class="body-tag-label"><span class="tag-cn">${escapeHtml(tagName)}</span><span class="tag-en">${escapeHtml(cfg.en)}</span></div>` +
         `<p class="body-tag-text">${content}</p>` +
         `</div>`;
     } else if (part.trim()) {
@@ -255,7 +393,7 @@ function formatBodyWithTags(body) {
   return { html, hasStructure: true };
 }
 
-function generateCardHtml(item, index, defaultDate) {
+function generateCardHtml(item, defaultDate, isLead = false) {
   const imgSrc = typeof item.image === 'string' ? item.image.trim() : '';
   const hasImg = imgSrc.length > 0;
   const firstCharMatch = (item.title || 'G').match(/[一-龥A-Za-z]/);
@@ -266,7 +404,7 @@ function generateCardHtml(item, index, defaultDate) {
     : `<div class="placeholder-char">${fallbackChar}</div>`;
 
   const tagText = item.type || '快讯';
-  const srcText = item.source || 'GAME INDUSTRY DAILY';
+  const srcText = item.source || '';
   const dateText = item.date || defaultDate;
 
   const rawBody = item.body || item.summary || '';
@@ -284,18 +422,19 @@ function generateCardHtml(item, index, defaultDate) {
     ? `<a href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer">${item.title}</a>`
     : item.title;
   const readMoreHtml = hasUrl
-    ? `<a href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer" class="read-more-link">READ FULL STORY ↗</a>`
+    ? `<a href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer" class="read-more-link">SOURCE ↗</a>`
     : '';
 
+  const cardClass = isLead ? 'news-card news-card--lead' : 'news-card';
+
   return `
-    <article class="news-card" style="animation: cardEnter 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: ${Math.min(index, 6) * 0.06}s;">
+    <article class="${cardClass}">
       <div class="news-card-img ${hasImg ? '' : 'no-img'}">${imgInner}</div>
       <div class="news-card-content">
         <div class="card-meta">
-          <span class="meta-tag">${tagText}</span>
-          <span>《${srcText}》</span>
-          <span>·</span>
-          <span>${dateText}</span>
+          <span class="meta-tag">${escapeHtml(tagText)}</span>
+          ${srcText ? `<span class="meta-source">${escapeHtml(srcText)}</span>` : ''}
+          <span>${escapeHtml(dateText)}</span>
         </div>
         <h3 class="card-title">${titleHtml}</h3>
         <div class="${bodyClass}">${bodyHtml}</div>
@@ -307,15 +446,19 @@ function generateCardHtml(item, index, defaultDate) {
     </article>`;
 }
 
+function getCategoryKeys() {
+  return (CONFIG.nav || [])
+    .filter(n => n.page === 'feed' && n.cat)
+    .map(n => n.cat);
+}
+
 function renderHomeFeed() {
   const container = document.getElementById('home-feed-container');
   if (!container || !currentData) return;
 
-  const allItems = [
-    ...(currentData.news || []),
-    ...(currentData.marketing || []),
-    ...(currentData.events || []),
-  ];
+  const allItems = getCategoryKeys().flatMap(key =>
+    Array.isArray(currentData[key]) ? currentData[key] : []
+  );
 
   if (allItems.length === 0) {
     container.innerHTML =
@@ -325,9 +468,10 @@ function renderHomeFeed() {
 
   container.innerHTML =
     `<div class="feed-header">` +
-    `<h2>本期全部快讯 <span class="en-part">ISSUE BRIEFING · ${allItems.length} ARTICLES</span></h2>` +
+    `<h2>本期全部快讯 <span class="en-part">ISSUE BRIEFING</span></h2>` +
+    `<span class="section-count">${allItems.length} ARTICLES</span>` +
     `</div>` +
-    `<div class="feed-container">${allItems.map((item, i) => generateCardHtml(item, i, currentData.date)).join('')}</div>`;
+    `<div class="feed-container">${allItems.map((item, i) => generateCardHtml(item, currentData.date, i === 0)).join('')}</div>`;
 }
 
 function renderFeed(category) {
@@ -345,7 +489,7 @@ function renderFeed(category) {
   const badge = document.getElementById('feed-count-badge');
   if (badge) {
     const scope = currentFeedIssueFilter === 'all' ? `${allIssues.length} ISSUES` : currentFeedIssueFilter;
-    badge.textContent = `${items.length} ARTICLES · ${scope}`;
+    badge.textContent = `${items.length} ARTICLES / ${scope}`;
   }
 
   const container = document.getElementById('news-feed-container');
@@ -357,7 +501,7 @@ function renderFeed(category) {
     return;
   }
 
-  container.innerHTML = items.map((item, i) => generateCardHtml(item, i, item.date)).join('');
+  container.innerHTML = items.map(item => generateCardHtml(item, item.date, false)).join('');
 }
 
 function renderReleases() {
@@ -378,7 +522,7 @@ function renderReleases() {
 
   const badge = document.getElementById('releases-count-badge');
   if (badge) {
-    badge.textContent = `${filtered.length} TITLES · ${currentPlatformFilter.toUpperCase()}`;
+    badge.textContent = `${filtered.length} TITLES / ${currentPlatformFilter.toUpperCase()}`;
   }
 
   if (filtered.length === 0) {
@@ -392,17 +536,17 @@ function renderReleases() {
     .map(r => {
       const parts = r.date.split('-');
       const monStr = engMonths[parseInt(parts[1], 10) - 1] || parts[1];
-      const platsHtml = (r.platforms || []).map(p => `<span>${p}</span>`).join('');
-      const devHtml = r.developer ? `<div class="rel-dev">${r.developer}</div>` : '';
+      const platsHtml = (r.platforms || []).map(p => `<span>${escapeHtml(p)}</span>`).join('');
+      const devHtml = r.developer ? `<div class="rel-dev">${escapeHtml(r.developer)}</div>` : '';
 
       return `
         <div class="release-item">
           <div class="rel-date">
-            <div class="day">${parts[2]}</div>
-            <div class="month">${monStr}</div>
+            <div class="day">${escapeHtml(parts[2])}</div>
+            <div class="month">${escapeHtml(monStr)}</div>
           </div>
           <div class="rel-content">
-            <div class="rel-title">${r.title}</div>
+            <div class="rel-title">${escapeHtml(r.title)}</div>
             <div class="rel-plats">${platsHtml}</div>
             ${devHtml}
           </div>
@@ -417,7 +561,7 @@ function renderMemeFeed() {
 
   const totalTrends = showcaseTrends.reduce((sum, blk) => sum + (blk.meme_trends || []).length, 0);
   const badge = document.getElementById('meme-count-badge');
-  if (badge) badge.textContent = `${totalTrends} TRENDS · BI-WEEKLY SAMPLE`;
+  if (badge) badge.textContent = `${totalTrends} TRENDS`;
 
   if (totalTrends === 0) {
     container.innerHTML =
@@ -426,38 +570,38 @@ function renderMemeFeed() {
   }
 
   container.innerHTML = showcaseTrends
-    .map((block, bIdx) => {
+    .map(block => {
       const listHtml = (block.meme_trends || [])
-        .map((trend, i) => {
+        .map(trend => {
           const trendName = stripEmoji(trend.trend_name || '');
           const hotness = stripEmoji((trend.hotness || '').replace(/\(.*?\)/g, '').trim());
           const aiQ = stripEmoji(trend.ai_question || '');
           const hasUrl = typeof trend.url === 'string' && trend.url.startsWith('http');
           const titleHtml = hasUrl
-            ? `<a href="${escapeAttr(trend.url)}" target="_blank" rel="noopener noreferrer">${trendName} ↗</a>`
-            : trendName;
+            ? `<a href="${escapeAttr(trend.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(trendName)} ↗</a>`
+            : escapeHtml(trendName);
 
           return `
-            <article class="meme-trend-item" style="animation:cardEnter 0.45s cubic-bezier(0.2,0.8,0.2,1) both;animation-delay:${Math.min(i, 6) * 0.06}s;">
+            <article class="meme-trend-item">
               <div class="meme-trend-header">
                 <div>
-                  ${trend.game ? `<span class="meme-game-tag">${trend.game}</span>` : ''}
+                  ${trend.game ? `<span class="meme-game-tag">${escapeHtml(trend.game)}</span>` : ''}
                   <h4 class="meme-trend-title">${titleHtml}</h4>
                 </div>
                 <div class="meme-trend-right">
-                  <span class="meme-hotness">${hotness}</span>
-                  <span class="meme-date">${trend.publish_date || ''}</span>
+                  <span class="meme-hotness">${escapeHtml(hotness)}</span>
+                  <span class="meme-date">${escapeHtml(trend.publish_date || '')}</span>
                 </div>
               </div>
               <div class="meme-trend-ai">
                 <span class="ai-label">INSIGHT</span>
-                <p>${aiQ}</p>
+                <p>${escapeHtml(aiQ)}</p>
               </div>
             </article>`;
         })
         .join('');
 
-      return `<div class="meme-issue-block" style="animation:fadeIn 0.35s ease both;animation-delay:${bIdx * 0.08}s;"><div class="meme-trends-list">${listHtml}</div></div>`;
+      return `<div class="meme-trends-list">${listHtml}</div>`;
     })
     .join('');
 }
@@ -488,7 +632,7 @@ function renderCalendar(year, month) {
     calGridEl.innerHTML = cells;
     calGridEl.onclick = e => {
       if (!e.target.classList.contains('has-issue')) return;
-      loadIssue(e.target.getAttribute('data-date'));
+      loadIssue(e.target.getAttribute('data-date'), true);
       const feedSection = document.querySelector('.home-feed-section');
       if (feedSection) {
         feedSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
